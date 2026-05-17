@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "slug": "future-of-ai",
+    "titleKey": "blogs.futureOfAi.title",
+    "descriptionKey": "blogs.futureOfAi.description",
+    "contentKey": "blogs.futureOfAi.content",
+    "image": "/images/vr.png",
+    "date": "2026-05-01"
+  },
+  {
+    "id": 2,
+    "slug": "nextjs-seo-guide",
+    "titleKey": "blogs.nextSeo.title",
+    "descriptionKey": "blogs.nextSeo.description",
+    "contentKey": "blogs.nextSeo.content",
+    "image": "/images/vr.png",
+    "date": "2026-05-02"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "home": {
+    "herosubtitle": "Featured Post",
+    "heroTitle": "How AI Will Change The Future",
+    "heroDesc": "The future of AI will see home robots having enhanced intelligence, increased capabilities, and becoming more personal and possibly cute. For example, home robots will overcome navigation, direction",
+    "readMore": "Read More"
+  },
+  "blog": {
+    "latest": "Latest Blogs",
+    "popular": "Popular Posts",
+    "readMore": "Read More"
+  },
+  "blogs": {
+    "futureOfAi": {
+      "title": "How AI Will Change The Future",
+      "description": "AI is transforming industries rapidly.",
+      "content": [
+        "Artificial intelligence is reshaping business.",
+        "Automation increases efficiency.",
+        "New careers are emerging."
+      ]
+    },
+    "nextSeo": {
+      "title": "Next.js SEO Guide",
+      "description": "Improve your rankings with modern SEO.",
+      "content": [
+        "Use metadata API.",
+        "Optimize images.",
+        "Create clean URLs."
+      ]
+    }
+  }
+}
